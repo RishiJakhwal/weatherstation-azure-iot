@@ -1,0 +1,14 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "COSMOS_ENDPOINT": "https://temp-sensor-cosmos-db.documents.azure.com:443/",
+    "COSMOS_KEY": "<paste-primary-key-here>",
+    "COSMOS_DATABASE": "WeatherStation",
+    "COSMOS_CONTAINER": "bme688_telemetry"
+  },
+  "Host": {
+    "CORS": "*"
+  }
+}
